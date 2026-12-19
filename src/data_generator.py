@@ -3,7 +3,6 @@ import numpy as np
 from sklearn.model_selection import train_test_split
 from pathlib import Path
 
-
 def generate_sparse_data(
     n_samples=600,
     n_features=300,
